@@ -25,19 +25,26 @@ Telegram passes the message to Google Apps Script. The script asks an AI model o
 ## Tools used
 Claude, Telegram Bot, Google Apps Script, Google Sheets, Groq
 
-<!-- Add screenshots here after uploading them, then remove these comment marks.
-## Screenshots
-![Bot chat](screenshots/bot-chat.png)
-![Receipt reading](screenshots/receipt-reading.png)
+## See It in Action
+From a Telegram message to a saved expense and a spending dashboard.
+
+### 1. Send an expense
+![Telegram bot chat](screenshots/telegram_bot_chat.png)
+
+### 2. Share a receipt
+![Receipt reading](screenshots/receipt_reading.png)
+
+### 3. Saved in Google Sheets
 ![Expenses sheet](screenshots/expenses-sheet.png)
-![Dashboard](screenshots/dashboard.png)
--->
 
-## My part
-I set up and connected my own copy: created the Telegram bot and Groq API key, deployed the web app, completed the setup form and paired my Telegram account.
+### 4. View the dashboard
+![Dashboard view 1](screenshots/dashboard_1.png)
 
-## How it was built
-Built during a guided live session, with code written by Claude. The code is not included in this repository.
+![Dashboard view 2](screenshots/dashboard_2.png)
+
+
+## My work
+I built my own working Money Tracker Agent: created the Telegram bot and Groq API key, deployed the Google Apps Script web app, configured the setup and connected everything to Google Sheets. The code is AI-generated and is not included in this repository.
 
 ## Limitations
 - The AI can misread, so entries need checking
